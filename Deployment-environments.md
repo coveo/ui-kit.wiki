@@ -2,7 +2,7 @@
 
 There are two deployment environments for Quantic: **Quantic Staging** and **Quantic Production**.
 
-Those environments have identical sets of variables and secrets (same names, same values in both environments):
+Those environments have identical sets of variables and secrets (same names and same values in both environments):
 
 - `SFDX_AUTH_JWT_KEY_FILE` (variable): The name of the private key file to pipe the `SFDX_AUTH_JWT_KEY` secret value into.
 - `SFDX_AUTH_JWT_USERNAME` (variable): The SFDX user name.
