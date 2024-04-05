@@ -13,6 +13,8 @@ Those values are used in the [Authorize an Org Using the JWT Flow](https://devel
 
 The only difference between the two environments is that Quantic Staging only enforces branch protection whereas Quantic Production also leverages the DX bot to automate approval of the last steps of the deployment process.
 
+Quantic end-to-end tests are run in the global environment with different consumer and private keys (the key file and user name are the same as in the Staging and Production environments). This implies that `SFDX_AUTH_CLIENT_ID` and `SFDX_AUTH_JWT_KEY` are also defined as repository secrets.
+
 ## Quantic Staging
 
 The `create-quantic-package` workflow uses this environment. This workflow is dispatched every day at 23:00 UTC.
