@@ -2,7 +2,7 @@
 
 There are two deployment environments for Quantic: **Quantic Staging** and **Quantic Production**.
 
-When deploying Quantic, we [authorize an org using the JWT flow](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_jwt_flow.htm) which requires the following variables and secrets:
+When deploying Quantic, we must [authorize an org using the JWT flow](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_jwt_flow.htm) which requires the following variables and secrets:
 
 - `SFDX_AUTH_JWT_KEY_FILE` (variable): The name of the private key file to pipe the `SFDX_AUTH_JWT_KEY` secret value into.
 - `SFDX_AUTH_JWT_USERNAME` (variable): The SFDX user name.
