@@ -1,6 +1,6 @@
 # Quantic
 
-There are two deployment environments for Quantic: **Quantic Staging** and **Quantic Production**.
+There are two [GitHub deployment environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment) for Quantic: [Quantic Staging](https://github.com/coveo/ui-kit/settings/environments/2646622374/edit) and [Quantic Production](https://github.com/coveo/ui-kit/settings/environments/2546058554/edit).
 
 When deploying Quantic, we must [authorize an org using the JWT flow](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_jwt_flow.htm) which requires the following variables and secrets:
 
