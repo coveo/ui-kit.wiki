@@ -9,7 +9,7 @@ Those environments have identical sets of variables and secrets (same names, sam
 - `SFDX_AUTH_CLIENT_ID` (secret): The SFDX JWT consumer key.
 - `SFDX_AUTH_JWT_KEY` (secret): The SFDX JWT private RSA key.
 
-Those values are used in the [Authorize an Org Using the JWT Flow](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_jwt_flow.htm) to deploy Quantic.
+Those values are used to [authorize an org using the JWT flow](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_jwt_flow.htm) when deploying Quantic.
 
 The only difference between the two environments is that Quantic Staging only enforces branch protection whereas Quantic Production also leverages the DX bot to automate approval of the last steps of the deployment process.
 
