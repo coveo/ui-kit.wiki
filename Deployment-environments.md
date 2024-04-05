@@ -11,7 +11,7 @@ Those environments have identical sets of variables and secrets (same names and 
 
 The only difference between the Quantic **Staging** and **Production** environments is that **Staging** only enforces branch protection whereas **Production** also leverages the DX bot to automate approval of the last steps of the deployment process.
 
-Quantic end-to-end tests are run in the global environment with a different set of consumer and private keys. However, the key file and user name are the same in end-to-end tests as in the Staging and Production environments. This implies that `SFDX_AUTH_CLIENT_ID` and `SFDX_AUTH_JWT_KEY` are also defined as repository secrets whereas `SFDX_AUTH_JWT_KEY_FILE` and `SFDX_AUTH_JWT_USERNAME` are not (since they are not sensitive values).
+Quantic end-to-end tests are run in the global environment with a different set of consumer and private keys. However, the key file and user name are the same in end-to-end tests as in the Staging and Production environments. This implies that `SFDX_AUTH_CLIENT_ID` and `SFDX_AUTH_JWT_KEY` are also defined as repository secrets while `SFDX_AUTH_JWT_KEY_FILE` and `SFDX_AUTH_JWT_USERNAME` are not, since they are not sensitive values.
 
 ## Staging
 
