@@ -13,10 +13,10 @@ The only difference between the Quantic **Staging** and **Production** environme
 
 Quantic end-to-end tests are run in the global environment with a different set of consumer and private keys. However, the key file and user name are the same in end-to-end tests as in the Staging and Production environments. This implies that `SFDX_AUTH_CLIENT_ID` and `SFDX_AUTH_JWT_KEY` are also defined as repository secrets whereas `SFDX_AUTH_JWT_KEY_FILE` and `SFDX_AUTH_JWT_USERNAME` are not (since they are not sensitive values).
 
-## Quantic Staging
+## Staging
 
 The `create-quantic-package` workflow uses this environment. This workflow is dispatched every day at 23:00 UTC.
 
-## Quantic Production
+## Production
 
 The `quantic-prod` job in the `release` workflow uses this environment. This workflow is dispatched every Wednesday at 13:00 UTC.
